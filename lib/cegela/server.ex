@@ -4,7 +4,6 @@ defmodule Cegela.Server do
   """
 
   use Plug.Router
-  use Sentry.PlugCapture
 
   plug(Plug.RequestId)
   plug(Plug.Logger, log: :debug)
